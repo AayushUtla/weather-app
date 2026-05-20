@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Weather Pro</title>
+
+  <!-- GOOGLE FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- BACKGROUND -->
+  <div class="background"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+
+    <div class="logo">
+      ☁️ <span>Weather</span> Pro
+    </div>
+
+    <div class="nav-right">
+
+      <button
+        class="theme-btn"
+        onclick="toggleTheme()"
+      >
+        🌙 Dark Mode
+      </button>
+
+      <button class="refresh-btn">
+        ❄️
+      </button>
+
+    </div>
+
+  </nav>
+
+  <!-- MAIN CONTAINER -->
+  <div class="container">
+
+    <!-- LEFT PANEL -->
+    <div class="left-panel">
+
+      <!-- HEADER -->
+      <div class="header-section">
+
+        <div>
+          <h1>Weather</h1>
+          <p>Real-time weather updates</p>
+        </div>
+
+        <div class="location-tag">
+          📍 Hyderabad, IN
+        </div>
+
+      </div>
+
+      <!-- SEARCH -->
+      <div class="search-box">
+
+        <input
+          type="text"
+          id="cityInput"
+          placeholder="Search city..."
+        >
+
+        <button onclick="getWeather()">
+          →
+        </button>
+
+      </div>
+
+      <!-- MAIN WEATHER -->
+      <div class="main-weather">
+
+        <!-- LEFT WEATHER -->
+        <div class="weather-left">
+
+          <div
+            class="weather-icon"
+            id="icon"
+          >
+            ⛅
+          </div>
+
+          <div>
+
+            <h2 id="cityName">
+              Hyderabad
+            </h2>
+
+            <div
+              class="temperature"
+              id="temp"
+            >
+              38°C
+            </div>
+
+            <p
+              class="condition"
+              id="desc"
+            >
+              Partly Cloudy
+            </p>
+
+            <p class="feels">
+              Feels like 41°C
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- WEATHER DETAILS -->
+        <div class="weather-details">
+
+          <div class="detail-card">
+
+            <span>🌡️</span>
+
+            <div>
+              <p>Temperature</p>
+              <h3 id="temp2">38°C</h3>
+            </div>
+
+          </div>
+
+          <div class="detail-card">
+
+            <span>💧</span>
+
+            <div>
+              <p>Humidity</p>
+              <h3>28%</h3>
+            </div>
+
+          </div>
+
+          <div class="detail-card">
+
+            <span>💨</span>
+
+            <div>
+              <p>Wind Speed</p>
+              <h3 id="wind">2.4 km/h</h3>
+            </div>
+
+          </div>
+
+          <div class="detail-card">
+
+            <span>👁️</span>
+
+            <div>
+              <p>Visibility</p>
+              <h3>10 km</h3>
+            </div>
+
+          </div>
+
+          <div class="detail-card">
+
+            <span>🌅</span>
+
+            <div>
+              <p>Sunrise</p>
+              <h3>5:53 AM</h3>
+            </div>
+
+          </div>
+
+          <div class="detail-card">
+
+            <span>🌇</span>
+
+            <div>
+              <p>Sunset</p>
+              <h3>6:44 PM</h3>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- BOTTOM STATS -->
+      <div class="bottom-stats">
+
+        <div class="mini-card">
+          🌬️ Air Quality
+          <h4>Good</h4>
+        </div>
+
+        <div class="mini-card">
+          ⚡ Pressure
+          <h4>1004 hPa</h4>
+        </div>
+
+        <div class="mini-card">
+          💧 Precipitation
+          <h4>0 mm</h4>
+        </div>
+
+        <div class="mini-card">
+          🧭 Wind Direction
+          <h4>NW</h4>
+        </div>
+
+      </div>
+
+      <!-- UPDATE -->
+      <div class="update">
+        ⟳ Last updated: Just now
+      </div>
+
+    </div>
+
+    <!-- RIGHT PANEL -->
+    <div class="right-panel">
+
+      <h2>5-Day Forecast</h2>
+
+      <div id="forecast"></div>
+
+    </div>
+
+  </div>
+
+  <!-- JAVASCRIPT -->
+  <script src="script.js"></script>
+
+</body>
+</html>
